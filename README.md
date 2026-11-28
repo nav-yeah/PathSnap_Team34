@@ -2,8 +2,6 @@
 
 PathSnap matches noisy GPS observations to candidate road segments, scores the candidates with a frozen Histogram Gradient Boosting classifier, and reconstructs a connected route with Viterbi decoding and directed route stitching.
 
-**Repository:** <https://github.com/nav-yeah/PathSnap_Team34>
-
 ## Project status
 
 The five-model comparison, Bayesian tuning, saved model, API, UI, Viterbi decoder, route stitching, evaluator run, and two-laptop setup are complete. The remaining submission deliverable is the consolidated technical report PDF.
@@ -183,5 +181,3 @@ py -3.12 -m ui.map_view `
 - The classifier's candidate scores are compatibility estimates, not calibrated HMM likelihoods.
 - Route stitching inserts a directed connector path only when one is reachable within the configured 2 km bound. It starts a new component across GPS gaps, unmatched observations, or unreachable transitions.
 - The evaluator partition must not be used to tune models, thresholds, or decoder settings. Keep reference data server-side and do not expose labels through the UI.
-
-For detailed deployment and troubleshooting guidance, see [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md). For an index of result files, see [`results/README.md`](results/README.md).

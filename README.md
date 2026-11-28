@@ -184,8 +184,4 @@ py -3.12 -m ui.map_view `
 - Route stitching inserts a directed connector path only when one is reachable within the configured 2 km bound. It starts a new component across GPS gaps, unmatched observations, or unreachable transitions.
 - The evaluator partition must not be used to tune models, thresholds, or decoder settings. Keep reference data server-side and do not expose labels through the UI.
 
-## Submission
-
-The submission consists of this public source repository and one consolidated technical report PDF. The report should use the committed experiment evidence, include the required maps and two-laptop screenshots, and describe proxy-label and route-continuity limitations.
-
 For detailed deployment and troubleshooting guidance, see [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md). For an index of result files, see [`results/README.md`](results/README.md).
